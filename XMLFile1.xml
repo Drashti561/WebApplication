@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Advertisements>
+	<Ad>
+		<ImageUrl>~/img/images1.bmp</ImageUrl>
+		<NavigateUrl>https://cutekaya.com/</NavigateUrl>
+		<AlternetText>CuteKaya</AlternetText>
+		<Impression>3</Impression>
+		<Keywords>soap,facewash,Skincare</Keywords>
+	</Ad>
+	<Ad>
+		<ImageUrl>img/images3.bmp</ImageUrl>
+		<NavigateUrl>https://cutekaya.com/</NavigateUrl>
+		<AlternetText>CuteKaya</AlternetText>
+		<Impression>3</Impression>
+		<Keywords>soap,facewash,skincare</Keywords>
+	</Ad>
+</Advertisements>
